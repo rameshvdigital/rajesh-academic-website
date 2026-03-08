@@ -1,0 +1,92 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/lora/500.css';
+@import '@fontsource/lora/600.css';
+@import '@fontsource/lora/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --deep-leaf-green: #2f5d50;
+  --fresh-sage: #a3b18a;
+  --soft-pollen-gold: #d8b04c;
+  --warm-soil-brown: #7a5c45;
+  --cream-background: #f8f6f0;
+  --charcoal-text: #1f2933;
+  --muted-gray: #52606d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream-background);
+  color: var(--charcoal-text);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.7;
+}
+
+.font-heading {
+  font-family: 'Lora', serif;
+}
+
+.section-shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 1200px;
+  padding-inline: 1.25rem;
+  padding-top: 1.75rem;
+  padding-bottom: 2.75rem;
+}
+
+.section-heading-wrap {
+  margin-bottom: 1.5rem;
+}
+
+.section-label {
+  margin: 0;
+  color: var(--muted-gray);
+  font-size: 0.87rem;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  font-weight: 600;
+}
+
+.section-title {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  color: var(--charcoal-text);
+  font-family: 'Lora', serif;
+  font-size: 2rem;
+  line-height: 1.14;
+}
+
+.quiet-card {
+  border-radius: 1rem;
+  border: 1px solid #d7dccd;
+  background: #ffffff;
+  padding: 1.4rem;
+  box-shadow: 0 6px 24px rgba(47, 93, 80, 0.07);
+}
+
+@media (min-width: 768px) {
+  .section-shell {
+    padding-inline: 2rem;
+    padding-top: 2.3rem;
+    padding-bottom: 3.8rem;
+  }
+
+  .section-title {
+    font-size: 2.3rem;
+  }
+}
